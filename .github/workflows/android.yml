@@ -1,4 +1,4 @@
-name: Android CI
+name: Build REPZ Android APK
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   build:
-    name: Build debug APK
+    name: Build REPZ Android APK
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -30,9 +30,12 @@ jobs:
           gradle-version: "8.9"
           arguments: assembleDebug
 
-      - name: Upload debug APK
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/REPZ-v0.1.0.apk
+
+      - name: Upload REPZ APK
         uses: actions/upload-artifact@v4
         with:
-          name: REPZ-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          name: REPZ-Android-v0.1.0
+          path: app/build/outputs/apk/debug/REPZ-v0.1.0.apk
           if-no-files-found: error
