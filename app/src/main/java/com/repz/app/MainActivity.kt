@@ -102,8 +102,7 @@ private fun HomeScreen(onStartPlan: () -> Unit) {
         Spacer(Modifier.height(24.dp))
         Text("REPZ", color = Lime, fontSize = 14.sp, fontWeight = FontWeight.Black, letterSpacing = 3.sp)
         Spacer(Modifier.height(22.dp))
-        Text("BUILD YOUR
-NEXT REP.", color = White, fontSize = 34.sp, lineHeight = 38.sp, fontWeight = FontWeight.ExtraBold)
+        Text("BUILD YOUR\nNEXT REP.", color = White, fontSize = 34.sp, lineHeight = 38.sp, fontWeight = FontWeight.ExtraBold)
         Spacer(Modifier.height(8.dp))
         Text("A training plan that adapts to your life.", color = Muted, fontSize = 14.sp)
         Spacer(Modifier.height(26.dp))
